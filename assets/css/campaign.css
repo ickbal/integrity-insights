@@ -1,0 +1,222 @@
+.route-content.campaign-content {
+  width: min(72rem, calc(100% - 2 * clamp(1rem, 4vw, 3.25rem)));
+  margin-inline: auto;
+  padding: clamp(1.6rem, 4vw, 3.5rem) 0 clamp(3rem, 7vw, 6rem);
+  color: var(--ink, #201f1b);
+  font-family: var(--ui, Archivo, sans-serif);
+}
+
+.campaign-content :is(a, summary):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.campaign-heading, .campaign-archive-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: .85rem 2rem;
+}
+
+.campaign-heading { margin-block-end: clamp(1rem, 2.2vw, 1.8rem); }
+
+.campaign-heading h1,
+.campaign-archive h2,
+.campaign-drawer-name {
+  margin: 0;
+  font-family: var(--display, "Barlow Condensed", "Arial Narrow", sans-serif);
+  font-weight: 700;
+}
+
+.campaign-heading h1 {
+  font-size: clamp(3.05rem, 6.6vw, 6rem);
+  letter-spacing: -.025em;
+  line-height: .93;
+}
+
+.campaign-intro { flex: 0 0 auto; }
+
+.campaign-intro p, .campaign-archive-heading p {
+  margin: 0;
+  color: var(--muted, #57544c);
+  font: 400 1rem/1.5 var(--reading, Literata, Georgia, serif);
+}
+
+.campaign-intro a, .campaign-archive-heading a {
+  display: inline-block;
+  min-height: 2rem;
+  padding-block: .25rem;
+  color: inherit;
+  font-size: .875rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+
+.campaign-wall {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  border: 1px solid var(--ink, #201f1b);
+  background: var(--ink, #201f1b);
+}
+
+.campaign-wall figure { margin: 0; }
+
+.campaign-centerpiece {
+  display: grid;
+  align-content: center;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  background: var(--signal, #f0ce42);
+  color: var(--ink, #201f1b);
+}
+
+.campaign-wall a, .campaign-contact-sheet a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.campaign-wall img, .campaign-contact-sheet img { display: block; }
+
+/* Frame the poster inside the screenshot; the link opens the intact story. */
+.campaign-wall .campaign-detail {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: 50% 43.7%;
+  border: 1px solid var(--ink, #201f1b);
+}
+
+.campaign-placard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  min-height: 2.75rem;
+  padding-block: .35rem;
+  font-size: .825rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.campaign-placard > :first-child,
+.campaign-contact-sheet a > span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .21em;
+}
+
+.campaign-detail-label {
+  border: 1px solid currentColor;
+  padding: .23rem .5rem;
+  font-size: .75rem;
+  font-weight: 500;
+}
+
+.campaign-displays {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  align-items: end;
+  justify-items: center;
+  gap: clamp(.6rem, 1.55vw, 1.4rem);
+  padding: clamp(1rem, 2.2vw, 1.65rem);
+  background: radial-gradient(rgb(243 240 229 / .13) .6px, transparent .6px) 0 0 / 6px 6px, var(--ink, #201f1b);
+  color: var(--paper, #f3f0e5);
+}
+
+.campaign-displays .campaign-display-exchange { width: min(100%, 9.25rem); }
+.campaign-displays .campaign-display-broadcast { width: min(100%, 11.25rem); }
+
+.campaign-displays img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #8c877a;
+}
+
+.campaign-archive {
+  margin-block-start: clamp(2.65rem, 6.5vw, 5.5rem);
+  scroll-margin-block-start: 2rem;
+}
+
+.campaign-archive-heading { margin-block-end: 1.35rem; }
+.campaign-archive h2 { font-size: clamp(2.55rem, 5.4vw, 4rem); line-height: 1; }
+.campaign-archive-heading p { margin-block-start: .35rem; }
+
+.campaign-drawer { border-block-start: 1px solid var(--rule, #bcb6a4); }
+.campaign-drawer:last-child { border-block-end: 1px solid var(--rule, #bcb6a4); }
+
+.campaign-drawer summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 1rem;
+  align-items: center;
+  gap: clamp(.65rem, 2.5vw, 2rem);
+  min-height: 3.9rem;
+  padding: .7rem clamp(.5rem, 1.4vw, 1rem);
+  cursor: pointer;
+  list-style: none;
+}
+
+.campaign-drawer summary::-webkit-details-marker { display: none; }
+
+.campaign-drawer summary::after {
+  content: "";
+  width: .65rem;
+  height: .65rem;
+  border-inline-end: 2px solid currentColor;
+  border-block-end: 2px solid currentColor;
+  transform: translateY(-.13rem) rotate(45deg);
+}
+
+.campaign-drawer[open] summary::after { transform: translateY(.13rem) rotate(225deg); }
+.campaign-drawer[open] summary { background: var(--signal, #f0ce42); }
+.campaign-drawer summary:not(:focus-visible):hover .campaign-drawer-name { text-decoration: underline; }
+.campaign-drawer-name { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1; }
+.campaign-drawer-count { font-size: .875rem; font-weight: 600; white-space: nowrap; }
+
+.campaign-contact-sheet {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1.4rem 1rem;
+  margin: 0;
+  padding: clamp(1rem, 2.4vw, 1.75rem);
+  background: #e8e4d7;
+  list-style: none;
+}
+
+.campaign-contact-sheet li { flex: 0 0 min(8.75rem, calc((100% - 1rem) / 2)); }
+
+.campaign-contact-sheet img {
+  width: 100%;
+  height: auto;
+  max-height: 14rem;
+  object-fit: contain;
+  object-position: left bottom;
+}
+
+.campaign-contact-sheet a > span {
+  display: block;
+  margin-block-start: .45rem;
+  border-block-start: 1px solid var(--rule, #bcb6a4);
+  padding: .45rem 0 .35rem;
+  font-size: .8rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+@media (max-width: 48rem) {
+  .campaign-heading { display: block; }
+  .campaign-intro { margin-block-start: .75rem; }
+  .campaign-wall { grid-template-columns: minmax(0, 1fr); }
+  .campaign-displays { grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); justify-content: center; }
+  .campaign-displays .campaign-display-exchange { justify-self: end; }
+  .campaign-displays .campaign-display-broadcast { justify-self: start; }
+}
+
+@media (max-width: 32rem) {
+  .campaign-heading h1 { max-width: 12ch; }
+  .campaign-archive-heading { display: block; }
+  .campaign-archive-heading a { margin-block-start: .5rem; }
+  .campaign-displays { padding-block-end: .65rem; }
+}

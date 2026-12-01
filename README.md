@@ -1,14 +1,14 @@
 # Integrity Insights
 
-A static rebuild of the Integrity Insights Wix site. Open `index.html` to view the homepage, or use the `integrity-insights` launch configuration in Claude Desktop for a local server. The site needs no build step, backend or external fonts.
+A static site for the Integrity Insights short film. The optional ballot scenario and the resources are separate destinations:
 
-- `index.html` is the PSA, timeline, campaign and team page.
-- `ethical-values.html` and `articles/` contain the index and articles.
-- `assets/` contains styles, local font files and licenses, cropped image assets and the menu script.
-- `_source/` and `_crops/` are working references, not publication files.
+- `index.html`: an illustrative decision, with an optional 3D inspection. Responses are not saved or sent.
+- `film/index.html`: the original PSA link, synopsis, timeline, and member credits.
+- `campaign/index.html`: the social campaign archive.
+- `ethical-values.html` and `articles/`: the reading index and the three complete articles.
 
-To publish the static version, use `index.html`, `ethical-values.html`, `articles/` and `assets/` as the contents of the public directory. This rebuild does not change the live Wix site.
+The site has no build step. Use the `integrity-insights` local preview configuration; the 3D module needs an HTTP origin and does not load when the ballot opens until you expand the inspection. The Three.js distribution and its license are in `assets/vendor/`. All fonts are local.
 
-The playable PSA is linked from the homepage and opens on YouTube. All 19 campaign images, 19 member bios and three full articles are included locally. The Join News link retains the original SPRM destination. The original Wix privacy and accessibility pages are linked as templates, not presented as policies for the rebuild.
+The deployable site is the HTML pages, `film/`, `campaign/`, `articles/`, and `assets/`. Store research, reference captures, and private design checkpoints under `_source/`, `_crops/`, or `previews/`; those are ignored by Git and not needed to deploy.
 
-Search the HTML for `data-placeholder` before publishing. It marks the Instagram and Facebook links, whose destinations were not available on the original site.
+The film link opens the original video on YouTube. The source site did not provide verified Instagram or Facebook URLs. Original Wix policy templates remain labeled as such where linked.
