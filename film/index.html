@@ -6,32 +6,31 @@
   <meta name="description" content="The original campus-election PSA, story timeline, and student credits.">
   <title>The film | Integrity Insights</title>
   <link rel="icon" type="image/svg+xml" href="../assets/img/scales.svg">
-  <link rel="stylesheet" href="../assets/css/experience.css">
-  <link rel="stylesheet" href="../assets/css/film.css">
+  <link rel="stylesheet" href="../assets/css/experience.css?v=broadcast">
+  <link rel="stylesheet" href="../assets/css/film.css?v=broadcast">
 </head>
 <body class="route-page film-page">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="route-header">
   <a class="route-brand" href="../">Integrity Insights</a>
   <nav class="route-nav" aria-label="Primary">
-    <a href="../">Ballot</a>
     <a href="../film/" aria-current="page">Film</a>
     <a href="../campaign/">Campaign</a>
     <a href="../ethical-values.html">Ethical Values</a>
   </nav>
 </header>
 <main id="main" class="route-content" tabindex="-1">
-  <div class="film-intro">
-    <div><p>Integrity and Anti-Corruption / Public Service Announcement</p><h1>Bribery does not<br>always look like cash</h1></div>
-    <nav class="film-index" aria-label="On this page"><a href="#screening">Screening</a><a href="#timeline">Timeline</a><a href="#members">Credits</a></nav>
+  <div class="screening-room">
+    <section class="film-screen" id="screening" aria-label="Screening">
+      <figure><img src="../assets/img/gift.webp" width="502" height="400" alt="A folded note marked GIFT, held between two students."></figure>
+      <div class="film-screen-link"><a href="https://www.youtube.com/watch?v=r1GLaFUNi5Y"><span aria-hidden="true">&#9654;</span> Watch the PSA on YouTube</a></div>
+    </section>
+    <aside class="film-intro">
+      <p>Integrity and Anti-Corruption / Public Service Announcement</p>
+      <h1>Bribery does not always look like cash</h1>
+      <nav class="film-index" aria-label="Film chapters"><a href="#offer">The offer</a><a href="#the-vote">The vote</a><a href="#breaking-news">Breaking news</a><a href="#members">Film credits</a></nav>
+    </aside>
   </div>
-  <section class="film-screen" id="screening" aria-label="Screening">
-    <figure><img src="../assets/img/candy.webp" width="1322" height="744" alt="Students reach into a bowl of purple-wrapped sweets in the PSA."></figure>
-    <div class="film-screen-link">
-      <p>Watch the original short film</p>
-      <a href="https://www.youtube.com/watch?v=r1GLaFUNi5Y"><span aria-hidden="true">&#9654;</span> Watch the PSA on YouTube</a>
-    </div>
-  </section>
   <section class="film-synopsis" aria-labelledby="synopsis-title">
     <h2 id="synopsis-title">About the PSA</h2>
     <div class="reading-copy">
@@ -41,7 +40,7 @@
   <section class="film-timeline" id="timeline" aria-labelledby="timeline-title" tabindex="-1">
     <h2 id="timeline-title">Timeline</h2>
     <ol class="beats" role="list">
-      <li class="beat beat-1">
+      <li id="offer" class="beat beat-1">
         <span class="beat-number" aria-hidden="true">01</span>
         <div class="beat-copy"><p><span class="lead">During a campus election, Candidate A, Wen Qi, strikes a quiet deal with a supporter:</span> <span class="tail">"If you win, I win."</span></p></div>
 
@@ -51,12 +50,12 @@
         <div class="beat-copy"><p><span class="lead">Soon after,</span> <span class="tail">students are handed free candies,</span></p></div>
         <figure class="beat-still"><img src="../assets/img/candy.webp" width="1322" height="744" alt="Students reach into a glass bowl of purple-wrapped candies in a classroom." loading="lazy" decoding="async"></figure>
       </li>
-      <li class="beat beat-3">
+      <li id="the-vote" class="beat beat-3">
         <span class="beat-number" aria-hidden="true">03</span>
         <div class="beat-copy"><p><span class="lead">and Wen Qi suddenly gains a large share of votes just days before polling closes, leading with</span> <span class="tail">67% against Candidate B's 33%.</span></p></div>
 
       </li>
-      <li class="beat beat-4 has-still">
+      <li id="breaking-news" class="beat beat-4 has-still">
         <span class="beat-number" aria-hidden="true">04</span>
         <div class="beat-copy"><p><span class="lead">A breaking news report reveals that, despite winning by a landslide, the university has found</span> <span class="tail">evidence of gratification and misuse of power.</span></p></div>
         <figure class="beat-still"><img src="../assets/img/broadcast.webp" width="434" height="214" alt="A campus election broadcast with a Breaking News banner." loading="lazy" decoding="async"></figure>

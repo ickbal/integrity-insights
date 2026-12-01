@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="700" viewBox="0 0 840 700">
+  <defs>
+    <radialGradient id="pool"><stop stop-color="#75a7a3" stop-opacity=".36"/><stop offset="1" stop-color="#1a4750" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lid" x2=".67" y2="1"><stop stop-color="#bfe7d5" stop-opacity=".67"/><stop offset=".42" stop-color="#548487" stop-opacity=".43"/><stop offset="1" stop-color="#143841" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="front" x2=".12" y2="1"><stop stop-color="#a6e0c8" stop-opacity=".27"/><stop offset=".39" stop-color="#6d9e9b" stop-opacity=".1"/><stop offset="1" stop-color="#aac9b6" stop-opacity=".39"/></linearGradient>
+    <linearGradient id="side" x2=".67" y2="1"><stop stop-color="#254a58" stop-opacity=".8"/><stop offset="1" stop-color="#79b6a1" stop-opacity=".28"/></linearGradient>
+    <filter id="blur" x="-.3" y="-.7" width="1.6" height="2.4"><feGaussianBlur stdDeviation="21"/></filter>
+  </defs>
+  <ellipse cx="425" cy="492" rx="405" ry="209" fill="url(#pool)"/>
+  <ellipse cx="432" cy="598" rx="268" ry="54" fill="#031d25" opacity=".75" filter="url(#blur)"/>
+  <path d="m177 311 368-44 152 103-370 47z" fill="url(#lid)" stroke="#c0efe2" stroke-opacity=".68" stroke-width="2"/>
+  <path d="M177 315l149 102v197L177 510z" fill="url(#side)" stroke="#9dd5cb" stroke-opacity=".58" stroke-width="2.5"/>
+  <path d="m327 417 370-47v200l-370 44z" fill="url(#front)" stroke="#b0dacf" stroke-opacity=".72" stroke-width="2.5"/>
+  <path d="m327 614 369-44m-364 33 357-44m-507-66 137 97m-137-266 137 94m12 8 357-47" fill="none" stroke="#d5eade" stroke-opacity=".39" stroke-width="2"/>
+  <path d="m338 342 167-23 31 23-169 23z" fill="#0d2930" stroke="#b3d4c0" stroke-opacity=".7" stroke-width="2"/>
+  <path d="m369 343 136-18 17 12-137 18z" fill="#071c21"/>
+  <path d="m352 451 106-13-77 153-27 5zm123-15 40-5-68 152-45 6zm177-23 24-3-55 153-24 3z" fill="#d2f7e8" opacity=".12"/>
+  <path d="m204 480 61 43 37-14 70 50 57-13 23 17 102-22 33 14 83-15" fill="none" stroke="#dcf2df" stroke-opacity=".32" stroke-width="6"/>
+  <path d="m344 607 349-45m-363-139-1 180m-141-101-1-175" fill="none" stroke="#cfede2" stroke-opacity=".66" stroke-width="2"/>
+</svg>

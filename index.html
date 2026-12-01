@@ -3,65 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An optional fictional campus election scenario about an offer with a condition.">
-  <title>The ballot | Integrity Insights</title>
+  <meta name="description" content="A short film about candy, a campus election, and the cost of a vote.">
+  <title>Integrity Insights | Campus election PSA</title>
   <link rel="icon" type="image/svg+xml" href="./assets/img/scales.svg">
-  <link rel="stylesheet" href="./assets/css/experience.css">
-  <link rel="stylesheet" href="./assets/css/ballot.css?v=offer-motion">
-  <script type="module" src="./assets/js/ballot.mjs?v=offer-motion"></script>
+  <link rel="stylesheet" href="./assets/css/experience.css?v=broadcast">
+  <link rel="stylesheet" href="./assets/css/broadcast.css?v=broadcast">
+  <script type="module" src="./assets/js/broadcast.mjs"></script>
 </head>
-<body class="route-page ballot-page">
+<body class="route-page broadcast-page">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="route-header">
-  <a class="route-brand" href="./">Integrity Insights</a>
+  <a class="route-brand" href="./" aria-current="page">Integrity Insights</a>
   <nav class="route-nav" aria-label="Primary">
-    <a href="./" aria-current="page">Ballot</a>
     <a href="./film/">Film</a>
     <a href="./campaign/">Campaign</a>
     <a href="./ethical-values.html">Ethical Values</a>
   </nav>
 </header>
-<main id="main" class="route-content" tabindex="-1">
-  <div class="ballot-layout">
-    <section class="ballot-brief" aria-labelledby="scenario-title">
-      <p class="ballot-specimen">A fictional campus election</p>
-      <h1 id="scenario-title">Would you<br>take the candy?</h1>
-      <p>You're about to vote in a campus election. A supporter offers you a piece of candy, but only if you vote for their candidate.</p>
-      <a class="film-direct" href="./film/">Skip to the film <span aria-hidden="true">&#8599;</span></a>
-    </section>
-    <section class="ballot-sheet" aria-labelledby="ballot-title">
-      <div class="ballot-top">
-        <span>Campus election</span>
-        <span>Practice ballot</span>
-      </div>
-      <h2 id="ballot-title">Your decision</h2>
-      <p class="ballot-quote">&ldquo;If you win, I win.&rdquo;</p>
-      <div class="ballot-ticket" data-ticket>
-        <div class="ticket-copy"><strong>One sweet</strong><span>Conditional on your vote</span></div>
-        <div class="offer-art" data-offer-art aria-hidden="true">
-          <img src="./assets/img/wrapped-sweet.svg" width="400" height="172" alt="">
-          <div class="offer-model" data-offer-model></div>
+<main id="main" tabindex="-1">
+  <section class="transmission" aria-labelledby="transmission-title" data-transmission>
+    <div class="signal-field" aria-hidden="true">
+      <div class="signal-shot signal-first" data-shot="0">
+        <div class="shot-poster">
+          <img class="box-poster" src="./assets/img/ballot-box.svg" width="840" height="700" alt="" fetchpriority="high">
+          <img class="sweet-poster" src="./assets/img/wrapped-sweet.svg" width="400" height="172" alt="">
         </div>
+        <div class="signal-model" data-signal-model></div>
       </div>
-      <div class="ballot-choices" role="group" aria-label="Your response to the offer" data-ballot-choices hidden>
-        <button type="button" data-choice="accept" aria-pressed="false"><span aria-hidden="true"></span>Take the candy</button>
-        <button type="button" data-choice="decline" aria-pressed="false"><span aria-hidden="true"></span>Decline the candy</button>
+      <div class="signal-shot signal-classroom" data-shot="1" hidden><img src="./assets/img/candy.webp" width="1322" height="744" alt=""></div>
+      <div class="signal-shot signal-news" data-shot="2" hidden><img src="./assets/img/broadcast.webp" width="434" height="214" alt=""></div>
+      <div class="signal-cut" data-cut></div>
+    </div>
+    <div class="transmission-copy">
+      <p class="signal-ident"><span aria-hidden="true"></span> Campus election <span aria-hidden="true">/</span> PSA</p>
+      <h1 id="transmission-title">Bribery does not<br>always look like<br>cash.</h1>
+      <p class="transmission-caption" data-caption>A quiet deal: &ldquo;If you win, I win.&rdquo;</p>
+      <div class="transmission-actions">
+        <a class="screen-action" href="./film/"><span aria-hidden="true">&#9654;</span> Watch the PSA</a>
+        <button class="playback" type="button" data-playback hidden>Pause opening</button>
       </div>
-      <section class="ballot-receipt" aria-live="polite" data-receipt>
-        <p data-outcome-title>No real vote is cast.</p>
-        <p data-outcome-copy>This decision is optional. Nothing is saved or sent.</p>
-      </section>
-      <button type="button" class="offer-replay" data-offer-replay hidden>
-        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.3 6.3a5.2 5.2 0 1 1 .6 5.1m-.6-8v2.9h3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Replay the offer
-      </button>
-    </section>
-  </div>
-  <nav class="route-exits" aria-label="Explore the project">
-    <a id="timeline" href="./film/#timeline"><span>See what happened</span><strong>Film timeline</strong></a>
-    <a id="campaign" href="./campaign/"><span>See how it was shared</span><strong>Campaign archive</strong></a>
-    <a id="members" href="./film/#members"><span>Meet the people behind it</span><strong>Film credits</strong></a>
+    </div>
+    <span class="signal-label" data-shot-label aria-hidden="true">Illustrated opening</span>
+  </section>
+  <nav class="chapter-dock" aria-label="Story chapters">
+    <a href="./film/#offer" data-chapter="0" aria-current="step"><span aria-hidden="true">01</span> The offer</a>
+    <a href="./film/#the-vote" data-chapter="1"><span aria-hidden="true">02</span> The vote</a>
+    <a href="./film/#breaking-news" data-chapter="2"><span aria-hidden="true">03</span> Breaking news</a>
   </nav>
+  <div class="broadcast-credits">
+    <a id="timeline" href="./film/#timeline">Film timeline</a>
+    <a id="campaign" href="./campaign/">Social Media Campaign</a>
+    <a id="members" href="./film/#members">Film credits</a>
+  </div>
 </main>
 <footer class="route-footer">
   <a class="route-brand" href="./">Integrity Insights</a>
