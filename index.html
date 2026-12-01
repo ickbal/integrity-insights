@@ -7,8 +7,8 @@
   <title>The ballot | Integrity Insights</title>
   <link rel="icon" type="image/svg+xml" href="./assets/img/scales.svg">
   <link rel="stylesheet" href="./assets/css/experience.css">
-  <link rel="stylesheet" href="./assets/css/ballot.css">
-  <script type="module" src="./assets/js/ballot.mjs"></script>
+  <link rel="stylesheet" href="./assets/css/ballot.css?v=offer-motion">
+  <script type="module" src="./assets/js/ballot.mjs?v=offer-motion"></script>
 </head>
 <body class="route-page ballot-page">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -36,9 +36,12 @@
       </div>
       <h2 id="ballot-title">Your decision</h2>
       <p class="ballot-quote">&ldquo;If you win, I win.&rdquo;</p>
-      <div class="ballot-ticket">
-        <svg width="92" height="48" viewBox="0 0 92 48" aria-hidden="true"><path d="m5 11 18 6 5-5q18-6 36 0l5 5 18-6-7 13 7 13-18-6-5 5q-18 6-36 0l-5-5-18 6 7-13z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m27 15-3 8 3 11m38-19 3 8-3 11M34 18q12-3 23 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-        <div><strong>One sweet</strong><span>Conditional on your vote</span></div>
+      <div class="ballot-ticket" data-ticket>
+        <div class="ticket-copy"><strong>One sweet</strong><span>Conditional on your vote</span></div>
+        <div class="offer-art" data-offer-art aria-hidden="true">
+          <img src="./assets/img/wrapped-sweet.svg" width="400" height="172" alt="">
+          <div class="offer-model" data-offer-model></div>
+        </div>
       </div>
       <div class="ballot-choices" role="group" aria-label="Your response to the offer" data-ballot-choices hidden>
         <button type="button" data-choice="accept" aria-pressed="false"><span aria-hidden="true"></span>Take the candy</button>
@@ -48,13 +51,10 @@
         <p data-outcome-title>No real vote is cast.</p>
         <p data-outcome-copy>This decision is optional. Nothing is saved or sent.</p>
       </section>
-      <details class="inspect-offer" data-inspect hidden>
-        <summary>Inspect the offer in 3D</summary>
-        <figure class="offer-object">
-          <div class="offer-object-view" data-offer-view aria-hidden="true"><img src="./assets/img/evidence-poster.svg" width="920" height="680" alt=""></div>
-          <figcaption><span data-offer-caption>A purple-wrapped sweet on the GIFT note.</span> <button class="offer-turn" type="button" data-offer-turn hidden>Rotate the sweet</button></figcaption>
-        </figure>
-      </details>
+      <button type="button" class="offer-replay" data-offer-replay hidden>
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.3 6.3a5.2 5.2 0 1 1 .6 5.1m-.6-8v2.9h3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Replay the offer
+      </button>
     </section>
   </div>
   <nav class="route-exits" aria-label="Explore the project">

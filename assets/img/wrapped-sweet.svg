@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 172" width="400" height="172">
+  <defs>
+    <linearGradient id="foil" x2=".18" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#492b57"/><stop offset=".18" stop-color="#705080"/><stop offset=".34" stop-color="#b994b5"/><stop offset=".42" stop-color="#debfd3"/><stop offset=".48" stop-color="#966e9f"/><stop offset=".66" stop-color="#654173"/><stop offset=".83" stop-color="#432955"/><stop offset="1" stop-color="#271838"/>
+    </linearGradient>
+    <linearGradient id="pleat" x2="0" y2="1"><stop stop-color="#a977a6"/><stop offset=".46" stop-color="#513260"/><stop offset=".68" stop-color="#a380ad"/><stop offset="1" stop-color="#3b2650"/></linearGradient>
+    <linearGradient id="crimp" x2="0" y2="1"><stop stop-color="#664250"/><stop offset=".32" stop-color="#cfad78"/><stop offset=".51" stop-color="#f5dbac"/><stop offset=".73" stop-color="#96815d"/><stop offset="1" stop-color="#634b55"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.8" width="1.4" height="2.6"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <ellipse cx="201" cy="118" rx="161" ry="15" fill="#332125" opacity=".34" filter="url(#shadow)"/>
+  <g transform="rotate(-10 200 84)">
+    <path d="m109 65-26-5L24 34l9 16-16 8 12 17-13 10 15 11-7 15 59-14 26-10zm184-2 29-9 49-12-8 15 16 9-9 9 11 13-22 7 13 11-52-12-29-10z" fill="url(#pleat)" stroke="#402950" stroke-width="1.4"/>
+    <path d="m26 40 60 31-49-16m-14 29 60-6-51 14m-5 14 62-16m276-44-48 19 47-10m13 31-55-9 36 17m10 8-49-16" fill="none" stroke="#dec3d9" stroke-width="1.4" opacity=".62"/>
+    <path d="M96 67q19-23 39-27 37-10 94-6 47-2 68 25l8 9-2 24q-14 24-51 28-66 10-107 2-38-5-49-27z" fill="url(#foil)" stroke="#382246" stroke-width="1.5"/>
+    <path d="M97 67q5-6 13-13-7 31 9 58-10-5-18-13zm196-12q7 6 12 13l-2 24q-5 10-14 15 11-24 4-52z" fill="url(#crimp)"/>
+    <path d="M122 62q53-18 143-8m-128 51q49 11 114 0m-79-65 29 9 53-2M127 93l21 8 43 1" fill="none" stroke="#f9d6e8" stroke-opacity=".25" stroke-width="1.7"/>
+  </g>
+</svg>

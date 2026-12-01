@@ -77,7 +77,7 @@ function documentProp(kind, w, h) {
   return prop;
 }
 
-function wrapperMesh() {
+export function wrapperMesh() {
   // Rings pinch at the neck and flare into twisted, pleated foil at both ends.
   const rings = [[-1.76, .39], [-1.66, .38], [-1.45, .32], [-1.21, .18], [-1.12, .16], [-.97, .35], [-.78, .47], [-.36, .49], [0, .49], [.38, .49], [.8, .47], [.99, .34], [1.13, .16], [1.22, .18], [1.47, .33], [1.67, .38], [1.76, .39]];
   const radial = 64;
@@ -113,7 +113,7 @@ function wrapperMesh() {
   return candy;
 }
 
-function studioReflection() {
+export function studioReflection() {
   const tile = document.createElement('canvas');
   tile.width = 512; tile.height = 256;
   const ctx = tile.getContext('2d');
